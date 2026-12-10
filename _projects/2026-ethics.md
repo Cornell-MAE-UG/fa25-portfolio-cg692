@@ -3,7 +3,7 @@ layout: project
 title: Engineering Ethics
 description: Report on Boeing 737 MAX Case
 technologies:
-image: 
+image: /assets/images/eng.png
 ---
 
 Ethics and the Boeing 737 MAX Case
